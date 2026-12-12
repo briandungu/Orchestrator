@@ -5,3 +5,10 @@ gradlew.bat text eol=crlf
 *.jar binary
 *.webp binary
 *.png binary
+
+# Language stats on GitHub: count the shipped code of the app and the API,
+# not tests or generated migrations.
+backend/tests/** linguist-detectable=false
+app/src/test/** linguist-detectable=false
+app/src/androidTest/** linguist-detectable=false
+backend/migrations/** linguist-generated=true
