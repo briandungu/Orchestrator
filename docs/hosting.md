@@ -8,7 +8,7 @@ Orchestrator is hosted on free plans:
 |---|---|---|
 | API | Render free web service `orchestrator-api` at https://orchestrator-api-nca1.onrender.com, Docker, Frankfurt | From [render.yaml](../render.yaml). Sleeps after 15 minutes without requests and takes about a minute to wake. |
 | Database | Neon free Postgres | Use the **direct** (unpooled) address. asyncpg's prepared statements don't work through Neon's pooler. |
-| Android app | GitHub release, built by [android-release.yml](../.github/workflows/android-release.yml) | Always-current link: `https://github.com/ray100-art/Orchestrator/releases/latest/download/Orchestrator.apk` |
+| Android app | GitHub release, built by [android-release.yml](../.github/workflows/android-release.yml) | Always-current link: `https://github.com/briandungu/Orchestrator/releases/latest/download/Orchestrator.apk` |
 
 ## What the free plans mean
 

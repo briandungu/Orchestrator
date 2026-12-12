@@ -1,7 +1,7 @@
 # Pull requests: unit tests and an unsigned release build, as a check.
 # A tag such as v1.0.0: the same, signed, published as a GitHub release at a link that always points
 # to the newest one:
-# https://github.com/ray100-art/Orchestrator/releases/latest/download/Orchestrator.apk
+# https://github.com/briandungu/Orchestrator/releases/latest/download/Orchestrator.apk
 name: Android release
 
 on:
